@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Результаты — Культурный навигатор</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+        </div>
+        <span class="logo-text">Культурный<br>навигатор</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Верхний ряд плашек: Категория + Город -->
+      <div class="res-top-row">
+        <div class="res-box res-category-box">
+          <span class="res-label">Твой культурный профиль</span>
+          <h1 class="res-main-title" id="top-category-title">Вам ближе всего: ...</h1>
+        </div>
+
+        <div class="res-box res-city-box">
+          <span class="res-label">Локация</span>
+          <div class="res-city-name" id="res-city-name">Самара</div>
+        </div>
+      </div>
+
+      <!-- Плашка с описанием категории и подборки -->
+      <div class="res-box res-desc-box">
+        <p id="category-description">
+          Подбираем подходящие мероприятия и события в выбранном вами городе...
+        </p>
+        <div class="res-actions-bar">
+          <div class="res-pills" id="profile-pills"></div>
+          <a href="../test/test.html" class="btn-secondary res-retry-btn">Пройти тест заново</a>
+        </div>
+      </div>
+
+      <!-- Список горизонтальных плашек мероприятий -->
+      <div class="events-stack" id="events-stack"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a href="#help" class="footer-link">возникли трудности?</a>
+      <div class="breadcrumbs">город / интересы / <strong>подборка</strong></div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/results.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выбор города — Культурный навигатор</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+        </div>
+        <span class="logo-text">Культурный<br>навигатор</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="step-label">00 / ТОЧКА СТАРТА</div>
+      <h1 class="city-page-title">Где ищем события?</h1>
+      <p class="subtitle">
+        Выберите свой город или один из двух ближайших, а мы<br>
+        покажем мероприятия в выбранной локации.
+      </p>
+
+      <div class="cities-grid">
+        <!-- Карточка 1: Самара (активная) -->
+        <a href="../test/test.html" class="city-card" data-city="samara">
+          <div class="city-map-box map-blue">
+            <svg viewBox="0 0 320 150" fill="none" xmlns="http://w3.org">
+              <g stroke="rgba(245, 241, 223, 0.14)" stroke-width="1">
+                <path d="M0 30H320M0 60H320M0 90H320M0 120H320"/>
+                <path d="M40 0V150M80 0V150M120 0V150M160 0V150M200 0V150M240 0V150M280 0V150"/>
+              </g>
+              <path d="M45 115 C 100 110, 120 75, 160 75 C 200 75, 220 40, 275 35" stroke="#F5F1DF" stroke-width="1.6" stroke-dasharray="4 4"/>
+              <circle cx="160" cy="75" r="24" fill="rgba(245, 241, 223, 0.15)"/>
+              <path d="M160 57C151.7 57 145 63.7 145 72C145 83.2 160 96 160 96C160 96 175 83.2 175 72C175 63.7 168.3 57 160 57Z" fill="#F5F1DF"/>
+              <circle cx="160" cy="72" r="5" fill="#0E1B2B"/>
+            </svg>
+          </div>
+          <div class="city-card-body">
+            <div class="city-card-top">
+              <span class="city-name">Самара</span>
+              <span class="city-arrow">→</span>
+            </div>
+            <div class="city-card-bottom">
+              <span class="city-coords">53° 12' N &nbsp;/&nbsp; 50° 06' E</span>
+              <span class="city-code">СМР</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Карточка 2: Санкт-Петербург (в разработке) -->
+        <div class="city-card is-disabled">
+          <div class="city-map-box map-sage">
+            <svg viewBox="0 0 320 150" fill="none" xmlns="http://w3.org">
+              <g stroke="rgba(245, 241, 223, 0.16)" stroke-width="1">
+                <path d="M0 30H320M0 60H320M0 90H320M0 120H320"/>
+                <path d="M40 0V150M80 0V150M120 0V150M160 0V150M200 0V150M240 0V150M280 0V150"/>
+              </g>
+              <path d="M45 115 C 100 110, 120 75, 160 75 C 200 75, 220 40, 275 35" stroke="#F5F1DF" stroke-width="1.6" stroke-dasharray="4 4"/>
+              <circle cx="160" cy="75" r="24" fill="rgba(245, 241, 223, 0.15)"/>
+              <path d="M160 57C151.7 57 145 63.7 145 72C145 83.2 160 96 160 96C160 96 175 83.2 175 72C175 63.7 168.3 57 160 57Z" fill="#F5F1DF"/>
+              <circle cx="160" cy="72" r="5" fill="#0E1B2B"/>
+            </svg>
+          </div>
+          <div class="city-card-body">
+            <div class="city-card-top">
+              <span class="city-name">Санкт-Петербург</span>
+              <span class="city-dev-badge">в разработке...</span>
+            </div>
+            <div class="city-card-bottom">
+              <span class="city-coords">59° 56' N &nbsp;/&nbsp; 30° 18' E</span>
+              <span class="city-code">СПБ</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 3: Казань (в разработке) -->
+        <div class="city-card is-disabled">
+          <div class="city-map-box map-blue">
+            <svg viewBox="0 0 320 150" fill="none" xmlns="http://w3.org">
+              <g stroke="rgba(245, 241, 223, 0.14)" stroke-width="1">
+                <path d="M0 30H320M0 60H320M0 90H320M0 120H320"/>
+                <path d="M40 0V150M80 0V150M120 0V150M160 0V150M200 0V150M240 0V150M280 0V150"/>
+              </g>
+              <path d="M45 115 C 100 110, 120 75, 160 75 C 200 75, 220 40, 275 35" stroke="#F5F1DF" stroke-width="1.6" stroke-dasharray="4 4"/>
+              <circle cx="160" cy="75" r="24" fill="rgba(245, 241, 223, 0.15)"/>
+              <path d="M160 57C151.7 57 145 63.7 145 72C145 83.2 160 96 160 96C160 96 175 83.2 175 72C175 63.7 168.3 57 160 57Z" fill="#F5F1DF"/>
+              <circle cx="160" cy="72" r="5" fill="#0E1B2B"/>
+            </svg>
+          </div>
+          <div class="city-card-body">
+            <div class="city-card-top">
+              <span class="city-name">Казань</span>
+              <span class="city-dev-badge">в разработке...</span>
+            </div>
+            <div class="city-card-bottom">
+              <span class="city-coords">55° 47' N &nbsp;/&nbsp; 49° 07' E</span>
+              <span class="city-code">КЗН</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="../index.html" class="back-link">← Назад</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a href="#help" class="footer-link">возникли трудности?</a>
+      <div class="breadcrumbs">город / интересы / подборка</div>
+    </div>
+  </footer>
+
+  <script>
+    const activeCityCard = document.querySelector('.city-card[data-city="samara"]');
+    if (activeCityCard) {
+      activeCityCard.addEventListener('click', () => {
+        localStorage.setItem('city', 'samara');
+        localStorage.setItem('cityName', 'Самара');
+      });
+    }
+  </script>
+</body>
+</html>
