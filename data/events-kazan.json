@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Мастерская Зайцева. Необычная живопись. Необычная графика",
+    "price": 650,
+    "date": "2027-01-02",
+    "theme": "Живопись, графика, современное искусство",
+    "category": "painting",
+    "link": "https://afisha.yandex.ru/kazan/art/jan"
+  },
+  {
+    "id": 2,
+    "name": "Выставка союза фотографов Республики Татарстан",
+    "price": 150,
+    "date": "2027-01-03",
+    "theme": "Фотография, современное искусство в ГМИИ РТ",
+    "category": "painting",
+    "link": "https://afisha.yandex.ru/kazan/art/jan"
+  },
+  {
+    "id": 3,
+    "name": "Выставка «За жизнь» в галерее «Хазинэ»",
+    "price": 150,
+    "date": "2027-01-04",
+    "theme": "Живопись, постоянная экспозиция в Казанском Кремле",
+    "category": "painting",
+    "link": "https://afisha.yandex.ru/kazan/art/jan"
+  },
+  {
+    "id": 4,
+    "name": "Выставка «Культурный код Казани: духовное наследие и традиции»",
+    "price": 300,
+    "date": "2027-01-05",
+    "theme": "Декоративно-прикладное искусство, история и культура",
+    "category": "painting",
+    "link": "https://kuda-kazan.ru/event/vystavka-kulturnyj-kod-kazani-duxovnoe-nasledie-i-traditsii/"
+  },
+  {
+    "id": 5,
+    "name": "Экспозиция Музея Е. А. Боратынского",
+    "price": 0,
+    "date": "2027-01-06",
+    "theme": "Искусство, усадебная культура XIX века",
+    "category": "painting",
+    "link": "https://kzn.kassir.ru/bilety-na-ekskursii/yanvar"
+  },
+  {
+    "id": 6,
+    "name": "Мураками. Концерт в «Максимилианс»",
+    "price": 2200,
+    "date": "2027-01-07",
+    "theme": "Концерт, поп-рок",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/kazan/concert/jan"
+  },
+  {
+    "id": 7,
+    "name": "Soprano Турецкого в Татарской филармонии",
+    "price": 3900,
+    "date": "2027-01-08",
+    "theme": "Концерт, вокальная музыка",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/kazan/concert/jan"
+  },
+  {
+    "id": 8,
+    "name": "CGM Orchestra. Hans Zimmer Universe в КРК «Пирамида»",
+    "price": 1500,
+    "date": "2027-01-09",
+    "theme": "Концерт, симфонический оркестр и саундтреки",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/kazan/concert/jan"
+  },
+  {
+    "id": 9,
+    "name": "Гарри Поттер и Миядзаки при свечах. Оркестр CAGMO",
+    "price": 1900,
+    "date": "2027-01-16",
+    "theme": "Концерт, классика и саундтреки при свечах",
+    "category": "music",
+    "link": "https://kzn.ticketland.ru/concert/january/"
+  },
+  {
+    "id": 10,
+    "name": "Вячеслав Бутусов и группа «Орден Славы»",
+    "price": 7000,
+    "date": "2027-01-26",
+    "theme": "Концерт, русский рок",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/kazan/concert/jan"
+  },
+  {
+    "id": 11,
+    "name": "Арт-медиация по выставке Баки Урманче в «Хазинэ»",
+    "price": 400,
+    "date": "2027-01-05",
+    "theme": "Образовательная экскурсия, искусство Татарстана",
+    "category": "education",
+    "link": "https://afisha.yandex.ru/kazan/art/jan"
+  },
+  {
+    "id": 12,
+    "name": "Творческая встреча с художником Мударисом Мингазовым",
+    "price": 300,
+    "date": "2027-01-05",
+    "theme": "Образовательная лекция, встреча с художником",
+    "category": "education",
+    "link": "https://afisha.yandex.ru/kazan/art/jan"
+  },
+  {
+    "id": 13,
+    "name": "Иммерсивная экскурсия «Наедине с историей» в Национальном музее РТ",
+    "price": 600,
+    "date": "2027-01-10",
+    "theme": "Историческая экскурсия, краеведение",
+    "category": "education",
+    "link": "https://kzn.kassir.ru/bilety-na-ekskursii/yanvar"
+  },
+  {
+    "id": 14,
+    "name": "Обзорная экскурсия «Сумерки и рассветы Дома Боратынских»",
+    "price": 250,
+    "date": "2027-01-12",
+    "theme": "Историческая экскурсия, литература и архитектура",
+    "category": "education",
+    "link": "https://kzn.kassir.ru/bilety-na-ekskursii/yanvar"
+  },
+  {
+    "id": 15,
+    "name": "Уроки старотатарской письменности в клубе «Шарык»",
+    "price": 400,
+    "date": "2027-01-18",
+    "theme": "Образовательная лекция, история и язык",
+    "category": "education",
+    "link": "https://kzn.ticketland.ru/education/lectures/january/"
+  },
+  {
+    "id": 16,
+    "name": "Спектакль «Дон Жуан» в Театре им. В. И. Качалова",
+    "price": 100,
+    "date": "2027-01-08",
+    "theme": "Театр, классическая комедия",
+    "category": "culture",
+    "link": "https://afisha.yandex.ru/kazan/theatre_show/jan"
+  },
+  {
+    "id": 17,
+    "name": "Спектакль «Ставки сделаны» в Театре на Булаке",
+    "price": 800,
+    "date": "2027-01-09",
+    "theme": "Театр, современная драматургия",
+    "category": "culture",
+    "link": "https://afisha.yandex.ru/kazan/theatre_show/jan"
+  },
+  {
+    "id": 18,
+    "name": "Ледовая сказка Ильи Авербуха «Щелкунчик и Мышиный король»",
+    "price": 1500,
+    "date": "2027-01-14",
+    "theme": "Ледовое шоу, классическая сказка",
+    "category": "culture",
+    "link": "https://www.afisha.ru/kazan/schedule_theatre/na-yanvar/"
+  },
+  {
+    "id": 19,
+    "name": "Спектакль «Мәхәббәт FM» в Театре им. Галиасгара Камала",
+    "price": 500,
+    "date": "2027-01-17",
+    "theme": "Театр, романтическая комедия",
+    "category": "culture",
+    "link": "https://afisha.yandex.ru/kazan/theatre_show/jan"
+  },
+  {
+    "id": 20,
+    "name": "Спектакль «Любовь на бис» в КСК «Уникс»",
+    "price": 1500,
+    "date": "2027-01-26",
+    "theme": "Театр, комедия, отношения",
+    "category": "culture",
+    "link": "https://afisha.yandex.ru/kazan/theatre_show/jan"
+  }
+]

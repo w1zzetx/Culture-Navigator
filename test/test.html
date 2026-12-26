@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Маршрут интересов — Культурный навигатор</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+        </div>
+        <span class="logo-text">Культурный<br>навигатор</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="quiz-layout">
+        <!-- Левая панель прогресса -->
+        <aside class="quiz-sidebar">
+          <div class="step-label">ТВОЙ МАРШРУТ</div>
+          <div class="step-counter" id="step-counter">Шаг 01 / 05</div>
+
+          <div class="progress-segments" id="progress-segments"></div>
+
+          <ul class="steps-nav" id="steps-nav"></ul>
+        </aside>
+
+        <!-- Правая карточка вопроса -->
+        <section class="quiz-card">
+          <div class="question-meta" id="question-meta">ВОПРОС 01 / КОМПАНИЯ</div>
+          <h1 class="quiz-title" id="question-title">Загрузка...</h1>
+          <p class="quiz-subtitle" id="question-subtitle"></p>
+
+          <div class="options-list" id="options-list"></div>
+
+          <button type="button" class="back-link quiz-back-btn" id="prev-btn">← Назад</button>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a href="#help" class="footer-link">возникли трудности?</a>
+      <div class="breadcrumbs">город / <strong>интересы</strong> / подборка</div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/test.js"></script>
+</body>
+</html>

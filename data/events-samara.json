@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Идите по моему следу. Выставка",
+    "price": 150,
+    "date": "2027-01-02",
+    "theme": "Современное и историческое искусство",
+    "category": "painting",
+    "link": "https://www.afisha.ru/exhibition/idite-po-moemu-sledu-1014330/"
+  },
+  {
+    "id": 2,
+    "name": "Разноцветные мотивы — выставка Олега Рамодина",
+    "price": 200,
+    "date": "2027-01-02",
+    "theme": "Живопись, графика, книжная иллюстрация",
+    "category": "painting",
+    "link": "https://artmus.ru/"
+  },
+  {
+    "id": 3,
+    "name": "Мифологемы — выставка Сергея Цедилова",
+    "price": 200,
+    "date": "2027-01-02",
+    "theme": "Авторская графика, иллюстрация, портрет",
+    "category": "painting",
+    "link": "https://artmus.ru/"
+  },
+  {
+    "id": 4,
+    "name": "Воображаемый космос",
+    "price": 250,
+    "date": "2027-01-02",
+    "theme": "Изобразительное искусство, выставка",
+    "category": "painting",
+    "link": "https://artspace1977.ru/samara/exhibitions/yanvar"
+  },
+  {
+    "id": 5,
+    "name": "Оксана Афанасьева. Предел видимости",
+    "price": 0,
+    "date": "2027-01-02",
+    "theme": "Фотография, инсталляция, современное искусство",
+    "category": "painting",
+    "link": "https://www.afisha.ru/exhibition/oksana-afanaseva-predel-vidimosti-1017767/"
+  },
+  {
+    "id": 6,
+    "name": "Soprano Турецкого. Новогоднее шоу",
+    "price": 2500,
+    "date": "2027-01-04",
+    "theme": "Концерт, вокальная музыка",
+    "category": "music",
+    "link": "https://spontanno.space/smr/concerts/soprano-turetskogo-novogodnee-shou--pasass53"
+  },
+  {
+    "id": 7,
+    "name": "RockCellos. Мировые рок-хиты на виолончелях",
+    "price": 3000,
+    "date": "2027-01-05",
+    "theme": "Концерт, рок и классические инструменты",
+    "category": "music",
+    "link": "https://spontanno.space/smr/january"
+  },
+  {
+    "id": 8,
+    "name": "Марат Яруллин",
+    "price": 1100,
+    "date": "2027-02-05",
+    "theme": "Концерт, эстрадная музыка",
+    "category": "music",
+    "link": "https://spontanno.space/smr/concerts/marat-yarullin-zbstur-samara--wdf3vf9j"
+  },
+  {
+    "id": 9,
+    "name": "Многоточие Самара 5.02",
+    "price": 2500,
+    "date": "2027-02-05",
+    "theme": "Концерт, хип-хоп",
+    "category": "music",
+    "link": "https://spontanno.space/smr/concerts/mnogotochie-samara-5-02--hbh5wyyy"
+  },
+  {
+    "id": 10,
+    "name": "Concord Orchestra. Симфонические рок-хиты. Крылья грифона",
+    "price": 1900,
+    "date": "2027-02-12",
+    "theme": "Концерт, симфонический рок",
+    "category": "music",
+    "link": "https://spontanno.space/smr/concerts/simfonicheskie-rok-khity-krylya-grifona-concord-orchestra--zbpxbkxq"
+  },
+  {
+    "id": 11,
+    "name": "Лекции в рамках выставки «Воображаемый космос»",
+    "price": 250,
+    "date": "2027-01-05",
+    "theme": "Образовательная лекция, искусство и космос",
+    "category": "education",
+    "link": "https://artspace1977.ru/samara/exhibitions/yanvar"
+  },
+  {
+    "id": 12,
+    "name": "Экскурсия по выставке «Путь к новому»",
+    "price": 100,
+    "date": "2027-01-02",
+    "theme": "Экскурсия, история и культура",
+    "category": "education",
+    "link": "https://artspace1977.ru/samara/exhibitions/yanvar"
+  },
+  {
+    "id": 13,
+    "name": "Экскурсия по основной экспозиции «Квартира семьи Ульяновых в г. Самаре. 1890–1893 гг.»",
+    "price": 150,
+    "date": "2027-01-02",
+    "theme": "Историческая экскурсия, краеведение",
+    "category": "education",
+    "link": "https://artspace1977.ru/samara/exhibitions/yanvar"
+  },
+  {
+    "id": 14,
+    "name": "Экскурсия по постоянной экспозиции Дома-музея М. В. Фрунзе",
+    "price": 120,
+    "date": "2027-01-02",
+    "theme": "История, музейная экскурсия",
+    "category": "education",
+    "link": "https://artspace1977.ru/samara/exhibitions/yanvar"
+  },
+  {
+    "id": 15,
+    "name": "Экскурсия «Роскошь и быт в эпоху модерна»",
+    "price": 100,
+    "date": "2027-01-02",
+    "theme": "История архитектуры и декоративного искусства",
+    "category": "education",
+    "link": "https://artspace1977.ru/samara/exhibitions/yanvar"
+  },
+  {
+    "id": 16,
+    "name": "Щелкунчик",
+    "price": 1300,
+    "date": "2027-01-02",
+    "theme": "Балет, классическая музыка",
+    "category": "culture",
+    "link": "https://spontanno.space/smr/ballet-opera/shchelkunchik--c8pyk6f0"
+  },
+  {
+    "id": 17,
+    "name": "Свидание вслепую",
+    "price": 1200,
+    "date": "2027-01-08",
+    "theme": "Театр, комедия, отношения",
+    "category": "culture",
+    "link": "https://spontanno.space/smr/dating/svidanie-vslepuyu--x8pxpzch"
+  },
+  {
+    "id": 18,
+    "name": "Новогодний экспресс",
+    "price": 2500,
+    "date": "2027-01-02",
+    "theme": "Детское, новогоднее интерактивное событие",
+    "category": "culture",
+    "link": "https://spontanno.space/smr/kids/novogodniy-ekspress-samara--x5wypmn1"
+  },
+  {
+    "id": 19,
+    "name": "Роддом",
+    "price": 1000,
+    "date": "2027-01-02",
+    "theme": "Театр, комедия",
+    "category": "culture",
+    "link": "https://spontanno.space/smr/theatre/roddom--a1dnz0fm"
+  },
+  {
+    "id": 20,
+    "name": "«Отцы и дети»",
+    "price": 400,
+    "date": "2027-02-03",
+    "theme": "Театр, классическая литература",
+    "category": "culture",
+    "link": "https://spontanno.space/smr/theatre/ottsy-i-deti--62wje0ey"
+  }
+]
