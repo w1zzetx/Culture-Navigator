@@ -1,0 +1,150 @@
+{
+  "categories": {
+    "painting": "Живопись",
+    "music": "Музыка",
+    "education": "Образование",
+    "culture": "Культура"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "step": "01",
+      "tag": "КОМПАНИЯ",
+      "shortTitle": "Компания",
+      "title": "С кем планируешь пойти?",
+      "subtitle": "Подумай, кого захочется позвать с собой.",
+      "options": [
+        {
+          "title": "Пойду сам",
+          "subtitle": "Хочу всё посмотреть в своём темпе",
+          "icon": "user",
+          "weights": { "painting": 2, "education": 1, "music": -1, "culture": 0 }
+        },
+        {
+          "title": "Возьму друзей",
+          "subtitle": "Хочу разделить впечатления",
+          "icon": "users",
+          "weights": { "music": 2, "culture": 2, "painting": 0, "education": -1 }
+        },
+        {
+          "title": "Ещё не решил",
+          "subtitle": "Сначала посмотрю, что есть",
+          "icon": "sparkle",
+          "weights": { "painting": 0, "music": 0, "education": 0, "culture": 0 }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "step": "02",
+      "tag": "АТМОСФЕРА",
+      "shortTitle": "Атмосфера",
+      "title": "Какой настрой тебе ближе?",
+      "subtitle": "Представь свой идеальный выходной.",
+      "options": [
+        {
+          "title": "Спокойно и без спешки",
+          "subtitle": "Хочу рассматривать детали и отдыхать",
+          "icon": "eye",
+          "weights": { "painting": 2, "education": 2, "music": -2, "culture": 1 }
+        },
+        {
+          "title": "Громко и энергично",
+          "subtitle": "Хочу зарядиться и побыть в движении",
+          "icon": "music",
+          "weights": { "music": 2, "culture": 1, "painting": -2, "education": -2 }
+        },
+        {
+          "title": "По настроению",
+          "subtitle": "Подойдут оба варианта",
+          "icon": "sparkle",
+          "weights": { "painting": 0, "music": 0, "education": 0, "culture": 0 }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "step": "03",
+      "tag": "ФОРМАТ",
+      "shortTitle": "Формат",
+      "title": "Как хочешь провести время?",
+      "subtitle": "Можно наблюдать или стать частью события.",
+      "options": [
+        {
+          "title": "Смотреть и узнавать",
+          "subtitle": "Экскурсия, выставка или показ",
+          "icon": "eye",
+          "weights": { "painting": 2, "education": 2, "culture": 1, "music": 0 }
+        },
+        {
+          "title": "Участвовать и пробовать",
+          "subtitle": "Открытая репетиция или мастер-класс",
+          "icon": "hand",
+          "weights": { "culture": 2, "education": 1, "music": 1, "painting": 0 }
+        },
+        {
+          "title": "И то и другое",
+          "subtitle": "Главное, чтобы было интересно",
+          "icon": "sparkle",
+          "weights": { "painting": 0, "music": 0, "education": 0, "culture": 0 }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "step": "04",
+      "tag": "ВРЕМЯ",
+      "shortTitle": "Время",
+      "title": "Сколько времени есть?",
+      "subtitle": "Прикинь, сколько готов потратить на событие.",
+      "options": [
+        {
+          "title": "Около часа",
+          "subtitle": "Хочу успеть заглянуть ненадолго",
+          "icon": "clock",
+          "weights": { "painting": 2, "education": 1, "culture": -1, "music": -1 }
+        },
+        {
+          "title": "Пару часов",
+          "subtitle": "Готов посвятить событию часть дня",
+          "icon": "clock",
+          "weights": { "culture": 2, "music": 2, "education": 1, "painting": 0 }
+        },
+        {
+          "title": "Неважно",
+          "subtitle": "Время найду, если событие зацепит",
+          "icon": "sparkle",
+          "weights": { "painting": 0, "music": 0, "education": 0, "culture": 0 }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "step": "05",
+      "tag": "ИНТЕРЕСЫ",
+      "shortTitle": "Интересы",
+      "title": "Что тебе интереснее?",
+      "subtitle": "Выбери направление, с которого хочешь начать.",
+      "options": [
+        {
+          "title": "Искусство и выставки",
+          "subtitle": "Картины, фотографии и новые идеи",
+          "icon": "image",
+          "weights": { "painting": 2, "education": 1, "culture": 0, "music": -1 }
+        },
+        {
+          "title": "Музыка и концерты",
+          "subtitle": "Живой звук и любимые треки",
+          "icon": "music",
+          "weights": { "music": 2, "culture": 1, "painting": -1, "education": -1 }
+        },
+        {
+          "title": "Хочу чего-то нового",
+          "subtitle": "Пока открыт к любому формату",
+          "icon": "sparkle",
+          "weights": { "culture": 2, "education": 2, "painting": 1, "music": 1 }
+        }
+      ]
+    }
+  ]
+}

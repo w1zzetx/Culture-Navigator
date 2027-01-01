@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Надя Ковба. «8 комнат» — выставка в ЗИМ Галерее",
+    "price": 1500,
+    "date": "2027-01-03",
+    "theme": "Современное искусство, интерактивная выставка",
+    "category": "painting",
+    "link": "https://www.afisha.ru/samara/schedule_exhibition/na-yanvar/"
+  },
+  {
+    "id": 2,
+    "name": "Выставка «Тишина» в ЗИМ Галерее",
+    "price": 850,
+    "date": "2027-01-04",
+    "theme": "Визуальное искусство, медитативная экспозиция",
+    "category": "painting",
+    "link": "https://smr.ticketland.ru/vystavki/january/"
+  },
+  {
+    "id": 3,
+    "name": "Разноцветные мотивы — выставка Олега Рамодина",
+    "price": 200,
+    "date": "2027-01-05",
+    "theme": "Живопись, графика, книжная иллюстрация",
+    "category": "painting",
+    "link": "https://afisha.yandex.ru/samara/art/jan"
+  },
+  {
+    "id": 4,
+    "name": "Воображаемый космос",
+    "price": 250,
+    "date": "2027-01-06",
+    "theme": "Изобразительное искусство, выставка",
+    "category": "painting",
+    "link": "https://artspace1977.ru"
+  },
+  {
+    "id": 5,
+    "name": "Оксана Афанасьева. Предел видимости",
+    "price": 0,
+    "date": "2027-01-08",
+    "theme": "Фотография, инсталляция, современное искусство",
+    "category": "painting",
+    "link": "https://www.afisha.ru/samara/schedule_exhibition/na-yanvar/"
+  },
+  {
+    "id": 6,
+    "name": "Soprano Турецкого. Новогоднее шоу",
+    "price": 2500,
+    "date": "2027-01-04",
+    "theme": "Концерт, вокальная музыка",
+    "category": "music",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 7,
+    "name": "RockCellos. Мировые рок-хиты на виолончелях",
+    "price": 3000,
+    "date": "2027-01-05",
+    "theme": "Концерт, рок и классические инструменты",
+    "category": "music",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 8,
+    "name": "Марат Яруллин",
+    "price": 1100,
+    "date": "2027-02-05",
+    "theme": "Концерт, эстрадная музыка",
+    "category": "music",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 9,
+    "name": "Многоточие — концерт в Самаре",
+    "price": 2500,
+    "date": "2027-02-05",
+    "theme": "Концерт, хип-хоп",
+    "category": "music",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 10,
+    "name": "Concord Orchestra. Симфонические рок-хиты. Крылья грифона",
+    "price": 1900,
+    "date": "2027-02-12",
+    "theme": "Концерт, симфонический рок",
+    "category": "music",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 11,
+    "name": "Лекции в рамках выставки «Воображаемый космос»",
+    "price": 250,
+    "date": "2027-01-05",
+    "theme": "Образовательная лекция, искусство и космос",
+    "category": "education",
+    "link": "https://www.afisha.ru/samara/schedule_excursion/na-yanvar/"
+  },
+  {
+    "id": 12,
+    "name": "Экскурсия по выставке «Путь к новому»",
+    "price": 100,
+    "date": "2027-01-04",
+    "theme": "Экскурсия, история и культура",
+    "category": "education",
+    "link": "https://www.afisha.ru/samara/schedule_excursion/na-yanvar/"
+  },
+  {
+    "id": 13,
+    "name": "Экскурсия по экспозиции «Квартира семьи Ульяновых в г. Самаре»",
+    "price": 150,
+    "date": "2027-01-06",
+    "theme": "Историческая экскурсия, краеведение",
+    "category": "education",
+    "link": "https://www.afisha.ru/samara/schedule_excursion/na-yanvar/"
+  },
+  {
+    "id": 14,
+    "name": "Экскурсия по постоянной экспозиции Дома-музея М. В. Фрунзе",
+    "price": 120,
+    "date": "2027-01-07",
+    "theme": "История, музейная экскурсия",
+    "category": "education",
+    "link": "https://www.afisha.ru/samara/schedule_excursion/na-yanvar/"
+  },
+  {
+    "id": 15,
+    "name": "Экскурсия «Роскошь и быт в эпоху модерна»",
+    "price": 100,
+    "date": "2027-01-09",
+    "theme": "История архитектуры и декоративного искусства",
+    "category": "education",
+    "link": "https://www.afisha.ru/samara/schedule_excursion/na-yanvar/"
+  },
+  {
+    "id": 16,
+    "name": "Мюзикл «Золушка» в Самарском театре драмы",
+    "price": 1200,
+    "date": "2027-01-03",
+    "theme": "Театр, мюзикл, сказка",
+    "category": "culture",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 17,
+    "name": "Балет «Щелкунчик» в Самарском театре оперы и балета",
+    "price": 1500,
+    "date": "2027-01-04",
+    "theme": "Балет, классическая музыка Чайковского",
+    "category": "culture",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 18,
+    "name": "Свидание вслепую — спектакль в Окружном Доме Офицеров",
+    "price": 1000,
+    "date": "2027-01-08",
+    "theme": "Театр, комедия",
+    "category": "culture",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 19,
+    "name": "Песчаная сказка — цирковое шоу Гии Эрадзе",
+    "price": 1800,
+    "date": "2027-01-03",
+    "theme": "Цирк, театрализованное представление",
+    "category": "culture",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  },
+  {
+    "id": 20,
+    "name": "«Отцы и дети» в Самарском театре драмы им. М. Горького",
+    "price": 400,
+    "date": "2027-02-03",
+    "theme": "Театр, классическая литература",
+    "category": "culture",
+    "link": "https://smr.ticketland.ru/afisha/january/"
+  }
+]
