@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Сокровища Казанского Кремля — выставка в центре «Эрмитаж-Казань»",
+    "price": 450,
+    "date": "2027-01-03",
+    "theme": "Изобразительное искусство, музейная экспозиция",
+    "category": "painting",
+    "link": "https://www.afisha.ru/kazan/events/na-yanvar/"
+  },
+  {
+    "id": 2,
+    "name": "Национальная галерея «Хазинэ»: живопись Татарстана XX–XXI веков",
+    "price": 350,
+    "date": "2027-01-04",
+    "theme": "Живопись, национальная культура и графика",
+    "category": "painting",
+    "link": "https://www.afisha.ru/kazan/events/na-yanvar/"
+  },
+  {
+    "id": 3,
+    "name": "Зимняя палитра — выставка в Галерее современного искусства ГМИИ РТ",
+    "price": 400,
+    "date": "2027-01-05",
+    "theme": "Современное искусство, фотография и графика",
+    "category": "painting",
+    "link": "https://www.afisha.ru/kazan/events/na-yanvar/"
+  },
+  {
+    "id": 4,
+    "name": "Свет зимней Казани — выставка молодых иллюстраторов в Смене",
+    "price": 300,
+    "date": "2027-01-07",
+    "theme": "Иллюстрация, зины, современная графика",
+    "category": "painting",
+    "link": "https://www.afisha.ru/kazan/events/na-yanvar/"
+  },
+  {
+    "id": 5,
+    "name": "Открытая экспозиция в арт-резиденции «Окно»",
+    "price": 0,
+    "date": "2027-01-09",
+    "theme": "Современное искусство, инсталляции",
+    "category": "painting",
+    "link": "https://www.afisha.ru/kazan/events/na-yanvar/"
+  },
+  {
+    "id": 6,
+    "name": "Оркестр при свечах. Аура шоу. Новогодняя сказка",
+    "price": 1690,
+    "date": "2027-01-09",
+    "theme": "Концерт, симфонический оркестр и саундтреки",
+    "category": "music",
+    "link": "https://www.afisha.ru/kazan/schedule_concert/na-yanvar/"
+  },
+  {
+    "id": 7,
+    "name": "Группа Стаса Намина «Цветы» — концерт в КРК «Пирамида»",
+    "price": 800,
+    "date": "2027-01-12",
+    "theme": "Концерт, легенды рок- и поп-музыки",
+    "category": "music",
+    "link": "https://kzn.ticketland.ru/concert/january/"
+  },
+  {
+    "id": 8,
+    "name": "Музыкальное лото со стендап-комиком в баре «Евгенич»",
+    "price": 891,
+    "date": "2027-01-15",
+    "theme": "Музыкальная игра, хиты и юмор",
+    "category": "music",
+    "link": "https://www.afisha.ru/kazan/schedule_concert/na-yanvar/"
+  },
+  {
+    "id": 9,
+    "name": "Зимний джазовый вечер в филармонии им. Г. Тукая",
+    "price": 1200,
+    "date": "2027-01-18",
+    "theme": "Джаз, живой инструментальный звук",
+    "category": "music",
+    "link": "https://www.afisha.ru/kazan/schedule_concert/na-yanvar/"
+  },
+  {
+    "id": 10,
+    "name": "Вечер инди-музыки в центре современной культуры «Смена»",
+    "price": 700,
+    "date": "2027-01-22",
+    "theme": "Концерт, локальная сцена и электроника",
+    "category": "music",
+    "link": "https://www.afisha.ru/kazan/schedule_concert/na-yanvar/"
+  },
+  {
+    "id": 11,
+    "name": "Экскурсия «Что там за кулисами?» в Казани",
+    "price": 600,
+    "date": "2027-01-03",
+    "theme": "Театральное закулисье, экскурсия",
+    "category": "education",
+    "link": "https://www.biletconcert.ru/ru/kazan/ekskursii/2027-01/"
+  },
+  {
+    "id": 12,
+    "name": "Новогодние экскурсии в театре им. К. Тинчурина",
+    "price": 500,
+    "date": "2027-01-05",
+    "theme": "История татарского театра, экскурсия",
+    "category": "education",
+    "link": "https://kzn.ticketland.ru/excursions/walk/january/"
+  },
+  {
+    "id": 13,
+    "name": "Пешеходная экскурсия «При свете неугасимой звезды!»",
+    "price": 550,
+    "date": "2027-01-15",
+    "theme": "Краеведение, прогулка по исторической Казани",
+    "category": "education",
+    "link": "https://kzn.ticketland.ru/excursions/walk/january/"
+  },
+  {
+    "id": 14,
+    "name": "Авторская экскурсия по Казанскому ТЮЗу",
+    "price": 800,
+    "date": "2027-01-23",
+    "theme": "История здания и сцены, закулисье",
+    "category": "education",
+    "link": "https://gu.bileton.ru/events/avtorskaya-ekskursiya-po-kazanskomu-tyuzu-287146"
+  },
+  {
+    "id": 15,
+    "name": "Стендап-экскурсия по центру Казани",
+    "price": 1000,
+    "date": "2027-01-06",
+    "theme": "Интерактивная прогулка с комиком, городские легенды",
+    "category": "education",
+    "link": "https://www.biletconcert.ru/ru/kazan/ekskursii/2027-01/"
+  },
+  {
+    "id": 16,
+    "name": "Снежный вальс — спектакль в КСК «Уникс»",
+    "price": 750,
+    "date": "2027-01-02",
+    "theme": "Театр, лирическая комедия",
+    "category": "culture",
+    "link": "https://kzn.kassir.ru/category/yanvar"
+  },
+  {
+    "id": 17,
+    "name": "Настоящий Щелкунчик — ледовое шоу в Татнефть Арене",
+    "price": 850,
+    "date": "2027-01-04",
+    "theme": "Ледовое шоу, фигурное катание и музыка",
+    "category": "culture",
+    "link": "https://kzn.kassir.ru/category/yanvar"
+  },
+  {
+    "id": 18,
+    "name": "Ледовая сказка Ильи Авербуха «Щелкунчик и Мышиный король»",
+    "price": 1500,
+    "date": "2027-01-14",
+    "theme": "Ледовый спектакль, семейное шоу",
+    "category": "culture",
+    "link": "https://www.afisha.ru/kazan/events/na-yanvar/"
+  },
+  {
+    "id": 19,
+    "name": "Спектакль «Мастер и Маргарита» в КРК «Пирамида»",
+    "price": 2000,
+    "date": "2027-01-19",
+    "theme": "Театр, мистическая драма по Булгакову",
+    "category": "culture",
+    "link": "https://kzn.ticketland.ru/concert/january/"
+  },
+  {
+    "id": 20,
+    "name": "Stand-up Show. Лучшее в Stand Up Club Kazan",
+    "price": 1000,
+    "date": "2027-01-24",
+    "theme": "Комедия, вечер стендапа",
+    "category": "culture",
+    "link": "https://kzn.ticketland.ru/concert/january/"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Иван Айвазовский — выставка в Русском музее",
+    "price": 800,
+    "date": "2027-01-03",
+    "theme": "Классическая живопись, маринистика",
+    "category": "painting",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/performances/exhibitions/"
+  },
+  {
+    "id": 2,
+    "name": "НИИ репутации. Модная фотография из собрания Фонда Still Art",
+    "price": 600,
+    "date": "2027-01-04",
+    "theme": "Фотография, современная визуальная культура",
+    "category": "painting",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/"
+  },
+  {
+    "id": 3,
+    "name": "Выставка современной графики и иллюстрации в Эрарте",
+    "price": 1000,
+    "date": "2027-01-05",
+    "theme": "Современное искусство, графика",
+    "category": "painting",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/performances/exhibitions/"
+  },
+  {
+    "id": 4,
+    "name": "Зимний салон петербургских художников",
+    "price": 0,
+    "date": "2027-01-06",
+    "theme": "Живопись, акварель, городской пейзаж",
+    "category": "painting",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/performances/exhibitions/"
+  },
+  {
+    "id": 5,
+    "name": "Свет и пространство — мультимедийная инсталляция в Севкабель Порту",
+    "price": 750,
+    "date": "2027-01-08",
+    "theme": "Медиа-арт, световые инсталляции",
+    "category": "painting",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/"
+  },
+  {
+    "id": 6,
+    "name": "Папин Олимпос — концерт в клубе Sound",
+    "price": 1800,
+    "date": "2027-01-04",
+    "theme": "Концерт, инди-рок и поп-панк",
+    "category": "music",
+    "link": "https://www.afisha.ru/spb/schedule_concert/na-yanvar/pop/"
+  },
+  {
+    "id": 7,
+    "name": "Ария — большой концерт в клубе А2",
+    "price": 2800,
+    "date": "2027-01-05",
+    "theme": "Концерт, хэви-метал и классика рока",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/saint-petersburg/concert/jan"
+  },
+  {
+    "id": 8,
+    "name": "ДиДюЛя — концерт в БКЗ «Октябрьский»",
+    "price": 2200,
+    "date": "2027-01-06",
+    "theme": "Инструментальная музыка, гитара",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/saint-petersburg/concert/jan"
+  },
+  {
+    "id": 9,
+    "name": "Орган при свечах в Петрикирхе",
+    "price": 1500,
+    "date": "2027-01-09",
+    "theme": "Классическая музыка, органный концерт",
+    "category": "music",
+    "link": "https://afisha.yandex.ru/saint-petersburg/concert/jan"
+  },
+  {
+    "id": 10,
+    "name": "Дора — концерт в клубе Космонавт",
+    "price": 3490,
+    "date": "2027-01-15",
+    "theme": "Концерт, поп-рок",
+    "category": "music",
+    "link": "https://www.afisha.ru/spb/schedule_concert/na-yanvar/pop/"
+  },
+  {
+    "id": 11,
+    "name": "Экскурсия «Театральный пролог» в Александринском театре",
+    "price": 2000,
+    "date": "2027-01-04",
+    "theme": "История театра, закулисье, архитектура",
+    "category": "education",
+    "link": "https://spb.kassir.ru/teatr/ekskursiya-teatralnyiy-prolog"
+  },
+  {
+    "id": 12,
+    "name": "Блистательный Александринский театр — авторская экскурсия",
+    "price": 2000,
+    "date": "2027-01-07",
+    "theme": "Экскурсия, история императорской сцены",
+    "category": "education",
+    "link": "https://spb.kassir.ru/bilety-na-ekskursii/yanvar"
+  },
+  {
+    "id": 13,
+    "name": "Экскурсия по парадным залам особняка А. А. Половцова",
+    "price": 1700,
+    "date": "2027-01-08",
+    "theme": "Архитектура, история петербургских особняков",
+    "category": "education",
+    "link": "https://www.afisha.ru/spb/schedule_excursion/na-yanvar/popularnie/"
+  },
+  {
+    "id": 14,
+    "name": "Путешествие по закулисью Мариинского театра",
+    "price": 2000,
+    "date": "2027-01-10",
+    "theme": "Экскурсия, театральное искусство",
+    "category": "education",
+    "link": "https://www.afisha.ru/spb/schedule_excursion/na-yanvar/popularnie/"
+  },
+  {
+    "id": 15,
+    "name": "Крейсер «Аврора» изнутри: билет и экскурсия",
+    "price": 1895,
+    "date": "2027-01-11",
+    "theme": "Военно-морская история, музей-корабль",
+    "category": "education",
+    "link": "https://www.afisha.ru/spb/schedule_excursion/na-yanvar/popularnie/"
+  },
+  {
+    "id": 16,
+    "name": "Не в свои сани не садись! — спектакль в Выборгском ДК",
+    "price": 1200,
+    "date": "2027-01-05",
+    "theme": "Театр, классическая комедия Островского",
+    "category": "culture",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/performances/exhibitions/"
+  },
+  {
+    "id": 17,
+    "name": "Балетные сцены во дворце — Дом учёных им. М. Горького",
+    "price": 2999,
+    "date": "2027-01-07",
+    "theme": "Балет, новогодняя экскурсия и концерт",
+    "category": "culture",
+    "link": "https://spb.showgogo.ru/events/theatre/baletnye-stseny-vo-dvortse-novogodnyaya-ekskursiya-i-kontsert/"
+  },
+  {
+    "id": 18,
+    "name": "Цветы для Элджернона — спектакль в театре Многоточие",
+    "price": 2150,
+    "date": "2027-01-12",
+    "theme": "Театр, современная драма",
+    "category": "culture",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/performances/exhibitions/"
+  },
+  {
+    "id": 19,
+    "name": "Стендап + Джаз: два концерта в один вечер",
+    "price": 1590,
+    "date": "2027-01-14",
+    "theme": "Юмор, живой джаз, вечернее шоу",
+    "category": "culture",
+    "link": "https://www.afisha.ru/spb/events/na-yanvar/"
+  },
+  {
+    "id": 20,
+    "name": "Стражи музея — интерактивная постановка",
+    "price": 1800,
+    "date": "2027-01-16",
+    "theme": "Интерактивный театр, семейный спектакль",
+    "category": "culture",
+    "link": "https://biletconcert.ru"
+  }
+]
